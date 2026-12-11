@@ -4,9 +4,12 @@
 		{
 			"golemTransmutation" :
 			{
-				"addInfo" : "creature.moonGolem",
-				"type" : "TRANSMUTATION",
-				"subtype" : "transmutationPerHealth",
+				"addInfo" : {
+					"transmuteBy" : "health",
+					"creature" : "moon-artifacts:moonGolem"
+				},
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "transmutation",
 				"val" : 40,
 				"limiters" : [
 					"anyOf",
